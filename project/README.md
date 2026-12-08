@@ -50,6 +50,8 @@ No API keys required. Uses deterministic mock data:
 
 ```bash
 USE_MOCK_DATA=true python scaffold.py
+ or
+(venv) project student$ USE_MOCK_DATA=true python -m starter.scaffold
 ```
 
 ### Live Mode
